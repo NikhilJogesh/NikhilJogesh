@@ -4,9 +4,9 @@ I study computer science at **VIT Chennai** and build web apps with TypeScript a
 
 ### Selected work
 
-<a href="https://github.com/NikhilJogesh/IDP-DEMO"><img src="icons/voice.svg" width="24" height="24" align="absmiddle" alt="" />&nbsp; <strong>EDITH</strong></a> &nbsp; A prototype that alerts blind pedestrians to one hazard at a time by voice.
+<a href="https://github.com/NikhilJogesh/IDP-DEMO"><img src="icons/voice.svg" width="24" height="24" align="absmiddle" alt="" />&nbsp; <strong>EDITH</strong></a> &nbsp; A prototype that gives blind pedestrians one spoken alert at a time.
 
-<a href="https://github.com/NikhilJogesh/Ripple"><img src="icons/ripple.svg" width="24" height="24" align="absmiddle" alt="" />&nbsp; <strong>Ripple</strong></a> &nbsp; A campus simulator for comparing ways to move classes when a building closes.
+<a href="https://github.com/NikhilJogesh/Ripple"><img src="icons/ripple.svg" width="24" height="24" align="absmiddle" alt="" />&nbsp; <strong>Ripple</strong></a> &nbsp; A simulator for rerouting classes when a campus building closes.
 
 <a href="https://github.com/NikhilJogesh/ecointel"><img src="icons/air.svg" width="24" height="24" align="absmiddle" alt="" />&nbsp; <strong>EcoIntel</strong></a> &nbsp; An air quality dashboard that forecasts PM2.5 levels 12 hours ahead.
 
