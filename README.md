@@ -2,26 +2,23 @@
 
 <p align="center"><sub>The second monitor is for moral support.</sub></p>
 
-### Hi, I’m Nikhil.
+## Hi, I’m Nikhil.
 
-I study computer science at **VIT Chennai**. I build web apps and experiment with applied AI. I’m looking for a **Summer 2027 software engineering internship**.
+I’m a computer science student at **VIT Chennai** (class of 2029). I build web apps in TypeScript and work with machine learning in Python. Lately I’ve been exploring a question through EDITH and Ripple — when several things happen at once, what should the user see or hear first?
+
+I’m looking for a **Summer 2027 software engineering internship**. [Portfolio](https://nikhiljogesh.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nikhil-jogesh-b2ba47371/)
 
 ### On my desk
 
-[**EDITH**](https://github.com/NikhilJogesh/IDP-DEMO) &nbsp; <sub>TypeScript · React · Express</sub><br>
-A prototype that tells blind pedestrians which hazard needs attention first.
+**[EDITH](https://github.com/NikhilJogesh/IDP-DEMO)** · <sub>TypeScript · React · Express</sub>
 
-[**Ripple**](https://github.com/NikhilJogesh/Ripple) &nbsp; <sub>Next.js · TypeScript</sub><br>
-Close a building on a simulated campus and see which classes need a new room.
+A camera can pick up a dozen things at once. Which one is worth interrupting someone for? In this prototype for blind and low-vision pedestrians, a vision model describes the scene. Local code ranks potential hazards and reads one alert aloud.
 
-[**EcoIntel**](https://github.com/NikhilJogesh/ecointel) &nbsp; <sub>Python · FastAPI · scikit-learn</sub><br>
-An air quality dashboard that forecasts PM2.5 levels for the next 12 hours.
+**[Ripple](https://github.com/NikhilJogesh/Ripple)** · <sub>Next.js · TypeScript</sub>
 
-[**SecureVote**](https://github.com/NikhilJogesh/Blockchain-Voting-System) &nbsp; <sub>Solidity · React · Ethers.js</sub><br>
-A campus voting demo where you lock in your choice and reveal it later.
+Close a campus building and see which classes lose their rooms. Ripple runs the same disruption against different responses so you can compare the trade-offs. The simulation runs in the browser using synthetic campus data.
 
-<p align="center">
-  <a href="https://nikhiljogesh.vercel.app/">Portfolio</a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/nikhil-jogesh-b2ba47371/">LinkedIn</a>
-</p>
+### Other projects
+
+- **[EcoIntel](https://github.com/NikhilJogesh/ecointel)** pairs live Open-Meteo readings with a 12-hour PM2.5 forecast from a Python regression model trained on historical air quality data from India.
+- **[SecureVote](https://github.com/NikhilJogesh/Blockchain-Voting-System)** is a campus election demo built with Solidity. Voters lock in a choice and reveal it later. The contract counts only revealed ballots, so anyone who misses the deadline loses their vote.
