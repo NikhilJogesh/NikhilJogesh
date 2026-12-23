@@ -1,0 +1,21 @@
+name: Profile checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the banner and project links
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          text = Path('README.md').read_text()
+          banner = Path(re.search(r'<img src="([^"]+)"', text)[1])
+          assert banner.read_bytes()[:3] == b'GIF'
+          for repo in ['EDITH', 'Ripple', 'ecointel', 'Blockchain-Voting-System']:
+              assert f'https://github.com/NikhilJogesh/{repo})' in text
+              assert f'https://nikhiljogesh.vercel.app/#{repo})' in text
+          PY
