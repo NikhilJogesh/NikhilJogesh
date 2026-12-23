@@ -1,19 +1,34 @@
-<a href="https://nikhiljogesh.vercel.app/"><img src="lamplight.webp" width="100%" alt="Nikhil Jogesh — visit my portfolio" /></a>
-
-I study computer science at **VIT Chennai** and build web apps with TypeScript and Python. I’m looking for a **Summer 2027 internship** in software engineering or applied AI.
-
-### Selected work
-
-<a href="https://github.com/NikhilJogesh/IDP-DEMO"><img src="icons/voice.svg" width="24" height="24" align="absmiddle" alt="" />&nbsp; <strong>EDITH</strong></a> &nbsp; A prototype that gives blind pedestrians one spoken alert at a time.
-
-<a href="https://github.com/NikhilJogesh/Ripple"><img src="icons/ripple.svg" width="24" height="24" align="absmiddle" alt="" />&nbsp; <strong>Ripple</strong></a> &nbsp; A simulator for rerouting classes when a campus building closes.
-
-<a href="https://github.com/NikhilJogesh/ecointel"><img src="icons/air.svg" width="24" height="24" align="absmiddle" alt="" />&nbsp; <strong>EcoIntel</strong></a> &nbsp; An air quality dashboard that forecasts PM2.5 levels 12 hours ahead.
-
-<a href="https://github.com/NikhilJogesh/Blockchain-Voting-System"><img src="icons/ballot.svg" width="24" height="24" align="absmiddle" alt="" />&nbsp; <strong>SecureVote</strong></a> &nbsp; A campus election prototype with commit–reveal voting in Solidity.
+<a href="https://nikhiljogesh.vercel.app/"><img src="desk.webp" width="100%" alt="Nikhil Jogesh — a little orange desk lamp lights up my name. Visit my portfolio." /></a>
 
 <p align="center">
-  <a href="https://nikhiljogesh.vercel.app/">Portfolio</a>
-  &nbsp; <img src="icons/star.svg" width="12" height="12" alt="" /> &nbsp;
-  <a href="https://www.linkedin.com/in/nikhil-jogesh-b2ba47371/">LinkedIn</a>
+  I’m a computer science student at <strong>VIT Chennai</strong> building web apps and AI prototypes.<br>
+  I’m looking for a <strong>Summer 2027 software engineering internship</strong>.
+</p>
+
+### On my desk
+
+<p>
+  <a href="https://github.com/NikhilJogesh/IDP-DEMO"><img src="icons/headphones.webp" align="left" width="47" height="47" alt="" /><strong>EDITH</strong></a> &nbsp; <sub>TypeScript · React · Express</sub><br>
+  Gives blind pedestrians a spoken alert about the most urgent hazard.
+</p>
+
+<p>
+  <a href="https://github.com/NikhilJogesh/Ripple"><img src="icons/campus.webp" align="left" width="47" height="47" alt="" /><strong>Ripple</strong></a> &nbsp; <sub>Next.js · TypeScript</sub><br>
+  Simulates how a building closure affects classes across campus.
+</p>
+
+<p>
+  <a href="https://github.com/NikhilJogesh/ecointel"><img src="icons/weather.webp" align="left" width="47" height="47" alt="" /><strong>EcoIntel</strong></a> &nbsp; <sub>Python · FastAPI · scikit-learn</sub><br>
+  Forecasts 12 hours of PM2.5 levels from four hourly readings.
+</p>
+
+<p>
+  <a href="https://github.com/NikhilJogesh/Blockchain-Voting-System"><img src="icons/ballot.webp" align="left" width="47" height="47" alt="" /><strong>SecureVote</strong></a> &nbsp; <sub>Solidity · React · Ethers.js</sub><br>
+  Lets voters commit a ballot and reveal it later in a test election.
+</p>
+
+<p align="center">
+  <a href="https://nikhiljogesh.vercel.app/"><strong>Portfolio ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/nikhil-jogesh-b2ba47371/"><strong>LinkedIn ↗</strong></a>
 </p>
