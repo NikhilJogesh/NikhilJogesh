@@ -1,38 +1,19 @@
+<a href="https://nikhiljogesh.vercel.app/"><img src="lamplight.webp" width="100%" alt="Nikhil Jogesh — visit my portfolio" /></a>
+
+I study computer science at **VIT Chennai** and build web apps with TypeScript and Python. I’m looking for a **Summer 2027 internship** in software engineering or applied AI.
+
+### Selected work
+
+<a href="https://github.com/NikhilJogesh/IDP-DEMO"><img src="icons/voice.svg" width="24" height="24" align="absmiddle" alt="" />&nbsp; <strong>EDITH</strong></a> &nbsp; A prototype that alerts blind pedestrians to one hazard at a time by voice.
+
+<a href="https://github.com/NikhilJogesh/Ripple"><img src="icons/ripple.svg" width="24" height="24" align="absmiddle" alt="" />&nbsp; <strong>Ripple</strong></a> &nbsp; A campus simulator for comparing ways to move classes when a building closes.
+
+<a href="https://github.com/NikhilJogesh/ecointel"><img src="icons/air.svg" width="24" height="24" align="absmiddle" alt="" />&nbsp; <strong>EcoIntel</strong></a> &nbsp; An air quality dashboard that forecasts PM2.5 levels 12 hours ahead.
+
+<a href="https://github.com/NikhilJogesh/Blockchain-Voting-System"><img src="icons/ballot.svg" width="24" height="24" align="absmiddle" alt="" />&nbsp; <strong>SecureVote</strong></a> &nbsp; A campus election prototype with commit–reveal voting in Solidity.
+
 <p align="center">
-  <img src="rook-banner.webp" alt="Low-poly rooftop scene with a warm lantern and a hooded Rook figure at night" width="100%" />
+  <a href="https://nikhiljogesh.vercel.app/">Portfolio</a>
+  &nbsp; <img src="icons/star.svg" width="12" height="12" alt="" /> &nbsp;
+  <a href="https://www.linkedin.com/in/nikhil-jogesh-b2ba47371/">LinkedIn</a>
 </p>
-
-<h1 align="center">Hi, I'm Nikhil Jogesh 👋</h1>
-
-<p align="center">
-  <strong>Full-stack development · Applied AI · Product-minded engineering</strong>
-</p>
-
-Computer Science and Engineering undergraduate at VIT Chennai building full-stack applications and applied AI prototypes. Like the Rook in the banner, I enjoy working quietly on difficult problems and making the final result feel clear and intentional.
-
-I enjoy turning ambiguous problems into clear, usable products—from accessibility tooling and campus decision systems to environmental forecasting dashboards.
-
-## Featured projects
-
-- [EDITH](https://github.com/NikhilJogesh/IDP-DEMO) — audio-first pedestrian awareness prototype that ranks scene risks and speaks one prioritized alert at a time.
-- [Ripple](https://github.com/NikhilJogesh/Ripple) — campus operations simulator for tracing disruptions, comparing interventions, and explaining trade-offs.
-- [SecureVote](https://github.com/NikhilJogesh/Blockchain-Voting-System) — Solidity commit–reveal voting system with wallet-gated workflows and public audit evidence.
-- [EcoIntel](https://github.com/NikhilJogesh/ecointel) — environmental dashboard combining Open-Meteo data with hourly PM2.5 forecasting.
-
-## Technical focus
-
-`TypeScript` · `React` · `Next.js` · `Node.js` · `FastAPI` · `Python` · `scikit-learn` · `Solidity` · `Git`
-
-## How I work
-
-- Start with the user problem and define the smallest useful product surface.
-- Prefer transparent prototypes with explicit limitations over inflated claims.
-- Use tests, typed boundaries, and clear documentation to make experiments dependable.
-- Keep the interface calm, accessible, and easy to understand.
-
-## Links
-
-- Portfolio: [nikhiljogesh.vercel.app](https://nikhiljogesh.vercel.app/)
-- LinkedIn: [linkedin.com/in/nikhil-jogesh-b2ba47371](https://www.linkedin.com/in/nikhil-jogesh-b2ba47371/)
-
-I’m seeking Summer 2027 software engineering internships where I can contribute to product development, backend/API work, testing, and applied machine learning.
