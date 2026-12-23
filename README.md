@@ -22,3 +22,9 @@ Close a campus building and see which classes lose their rooms. Ripple runs the 
 
 - **[EcoIntel](https://github.com/NikhilJogesh/ecointel)** pairs live Open-Meteo readings with a 12-hour PM2.5 forecast from a Python regression model trained on historical air quality data from India.
 - **[SecureVote](https://github.com/NikhilJogesh/Blockchain-Voting-System)** is a campus election demo built with Solidity. Voters lock in a choice and reveal it later. The contract counts only revealed ballots, so anyone who misses the deadline loses their vote.
+
+### Robotics
+
+**[RoboRoarz 2024 · Singapore](https://www.linkedin.com/feed/update/urn:li:activity:7366705348197478402/)**
+
+My school team was the only team selected from 30 schools to compete in Singapore. I competed in robot design, programmed a virtual robot to navigate mazes using block-based code, and raced a physical robot.
