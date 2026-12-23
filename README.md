@@ -1,4 +1,4 @@
-<a href="https://nikhiljogesh.vercel.app/"><img src="midnight-flight.gif" width="100%" alt="A plane flies over Manhattan beyond a lamplit coding desk. The second monitor shows the Hopium meme. Visit Nikhil’s portfolio." /></a>
+<a href="https://nikhiljogesh.vercel.app/"><img src="manhattan-rain-loop.gif" width="100%" alt="A lamp lights a coding desk overlooking Manhattan at night. The second monitor shows the Hopium meme. Visit Nikhil’s portfolio." /></a>
 
 <p align="center"><sub>The second monitor is for moral support.</sub></p>
 
